@@ -48,8 +48,8 @@
     "postpack": "backstage-cli package postpack"
   },
   "dependencies": {
-    "@backstage/backend-defaults": "^0.18.0",
-    "@backstage/backend-openapi-utils": "^0.7.2",
+    "@backstage/backend-defaults": "^0.20.0",
+    "@backstage/backend-openapi-utils": "^0.8.0",
     "@backstage/backend-plugin-api": "^1.10.1",
     "@backstage/catalog-client": "^1.16.2",
     "@backstage/catalog-model": "^1.10.1",
@@ -72,8 +72,8 @@
   },
   "devDependencies": {
     "@backstage/backend-test-utils": "^1.11.7",
-    "@backstage/cli": "^0.36.6",
-    "@backstage/repo-tools": "^0.19.1",
+    "@backstage/cli": "^0.37.0",
+    "@backstage/repo-tools": "^0.20.0",
     "@backstage/test-utils": "^1.7.22",
     "@types/supertest": "^7.0.0",
     "jest-mock-extended": "^4.0.0",
